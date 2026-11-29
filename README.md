@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🔩 "Principle of least astonishment: faça o que o usuário espera." — Anônimo</i>
+  <i>🌺 "Roadmap técnico alinhado ao roadmap de produto: engenharia e produto na mesma direção." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
