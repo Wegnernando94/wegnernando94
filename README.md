@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🎭 "Synthetic monitoring: simule usuários reais para detectar problemas antes deles." — Anônimo</i>
+  <i>🧊 "Exponential backoff with jitter: evite thundering herd em falhas." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
