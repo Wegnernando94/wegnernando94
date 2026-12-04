@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🦁 "Staff engineer: influência técnica sem autoridade hierárquica." — Anônimo</i>
+  <i>🔑 "Secrets rotation automatizada: segurança sem depender de disciplina humana." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
