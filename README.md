@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🔑 "Secrets rotation automatizada: segurança sem depender de disciplina humana." — Anônimo</i>
+  <i>🚀 "Continuous experimentation: hipótese, teste, aprenda, repita." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
