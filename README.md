@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🚀 "Continuous experimentation: hipótese, teste, aprenda, repita." — Anônimo</i>
+  <i>🌟 "Engenharia de software é trabalho de equipe disfarçado de trabalho individual." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
