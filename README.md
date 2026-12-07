@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🌟 "Engenharia de software é trabalho de equipe disfarçado de trabalho individual." — Anônimo</i>
+  <i>🧠 "Primeira lei da computação: toda abstração vaza em algum momento." — Joel Spolsky</i>
   <!-- QUOTE_END -->
 </div>
 
