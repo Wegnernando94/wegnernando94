@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🧠 "Primeira lei da computação: toda abstração vaza em algum momento." — Joel Spolsky</i>
+  <i>🎪 "Sprint goal é o porquê da sprint, não o quê." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
