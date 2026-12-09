@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🎪 "Sprint goal é o porquê da sprint, não o quê." — Anônimo</i>
+  <i>🌍 "Internacionalização desde o início. Retroatividade é cara." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
