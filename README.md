@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🏆 "O melhor sistema de monitoramento é o que acorda o certo quando o certo falha." — Anônimo</i>
+  <i>💡 "Complexidade é o inimigo da segurança." — Bruce Schneier</i>
   <!-- QUOTE_END -->
 </div>
 
