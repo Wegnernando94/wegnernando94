@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>💡 "Complexidade é o inimigo da segurança." — Bruce Schneier</i>
+  <i>🔭 "DORA metrics: frequency, lead time, MTTR, change fail rate — o pulso da engenharia." — DORA</i>
   <!-- QUOTE_END -->
 </div>
 
