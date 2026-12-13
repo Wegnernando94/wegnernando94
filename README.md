@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🔭 "DORA metrics: frequency, lead time, MTTR, change fail rate — o pulso da engenharia." — DORA</i>
+  <i>🌱 "Contribuir para open source é aprender com os melhores de graça." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
