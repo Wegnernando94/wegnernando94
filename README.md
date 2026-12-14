@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🌱 "Contribuir para open source é aprender com os melhores de graça." — Anônimo</i>
+  <i>⚡ "Lazy loading: carregue apenas o que o usuário precisa agora." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
