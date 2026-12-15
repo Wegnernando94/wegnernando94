@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>⚡ "Lazy loading: carregue apenas o que o usuário precisa agora." — Anônimo</i>
+  <i>🎵 "Bom software é invisível. O usuário só nota quando falta." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
