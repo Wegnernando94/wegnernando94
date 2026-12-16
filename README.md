@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🎵 "Bom software é invisível. O usuário só nota quando falta." — Anônimo</i>
+  <i>🦋 "Composability: componentes pequenos que se combinam em sistemas grandes." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
