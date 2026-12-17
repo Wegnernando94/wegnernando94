@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🦋 "Composability: componentes pequenos que se combinam em sistemas grandes." — Anônimo</i>
+  <i>🌊 "CAP theorem: você pode ter dois dos três. Escolha sabiamente." — Eric Brewer</i>
   <!-- QUOTE_END -->
 </div>
 
