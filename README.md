@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🔬 "OWASP Top 10: o básico de segurança que todo desenvolvedor deve conhecer." — OWASP</i>
+  <i>🏗️ "Ports and adapters: o núcleo do sistema não conhece o mundo externo." — Alistair Cockburn</i>
   <!-- QUOTE_END -->
 </div>
 
