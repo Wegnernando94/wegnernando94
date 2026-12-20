@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🏗️ "Ports and adapters: o núcleo do sistema não conhece o mundo externo." — Alistair Cockburn</i>
+  <i>🎬 "Semantic release: versione automaticamente baseado nos commits." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
