@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🎬 "Semantic release: versione automaticamente baseado nos commits." — Anônimo</i>
+  <i>🌵 "Recovery time objective: quanto tempo você tem para recuperar antes de impactar o negócio?" — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
