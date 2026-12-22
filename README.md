@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🌵 "Recovery time objective: quanto tempo você tem para recuperar antes de impactar o negócio?" — Anônimo</i>
+  <i>🔮 "RAG: dê ao LLM o contexto que ele não tem no treinamento." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
