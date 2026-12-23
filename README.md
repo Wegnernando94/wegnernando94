@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🔮 "RAG: dê ao LLM o contexto que ele não tem no treinamento." — Anônimo</i>
+  <i>🧬 "Continuous architecture: arquitetura que evolui com o produto." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
