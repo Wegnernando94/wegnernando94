@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🧬 "Continuous architecture: arquitetura que evolui com o produto." — Anônimo</i>
+  <i>🎸 "Trunk-based development reduz conflitos de merge e aumenta integração real." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
