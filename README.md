@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🎸 "Trunk-based development reduz conflitos de merge e aumenta integração real." — Anônimo</i>
+  <i>🏰 "Saga choreography vs orchestration: escolha o nível de controle que precisa." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
