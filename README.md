@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🏰 "Saga choreography vs orchestration: escolha o nível de controle que precisa." — Anônimo</i>
+  <i>🌻 "Cognitive load do desenvolvedor: reduza a fricção, aumente o fluxo." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
