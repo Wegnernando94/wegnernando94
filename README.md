@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🌻 "Cognitive load do desenvolvedor: reduza a fricção, aumente o fluxo." — Anônimo</i>
+  <i>🔴 "Error budget: quanto você pode falhar antes de parar de lançar features." — Google SRE</i>
   <!-- QUOTE_END -->
 </div>
 
