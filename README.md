@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🔴 "Error budget: quanto você pode falhar antes de parar de lançar features." — Google SRE</i>
+  <i>🎠 "Policy as code: auditoria e compliance automatizados." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
