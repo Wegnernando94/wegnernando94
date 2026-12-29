@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🎠 "Policy as code: auditoria e compliance automatizados." — Anônimo</i>
+  <i>🌴 "Coesão funcional é o mais alto nível de coesão. Busque-a." — Larry Constantine</i>
   <!-- QUOTE_END -->
 </div>
 
