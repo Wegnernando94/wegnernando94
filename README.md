@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🌴 "Coesão funcional é o mais alto nível de coesão. Busque-a." — Larry Constantine</i>
+  <i>🧲 "Developer advocacy começa com boa documentação e exemplos reais." — Anônimo</i>
   <!-- QUOTE_END -->
 </div>
 
