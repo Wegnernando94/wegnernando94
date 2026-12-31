@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🧲 "Developer advocacy começa com boa documentação e exemplos reais." — Anônimo</i>
+  <i>🏔️ "Partition tolerance é obrigatório em sistemas distribuídos. Escolha C ou A." — Eric Brewer</i>
   <!-- QUOTE_END -->
 </div>
 
