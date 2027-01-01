@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>🏔️ "Partition tolerance é obrigatório em sistemas distribuídos. Escolha C ou A." — Eric Brewer</i>
+  <i>💡 "A qualidade nunca é um acidente; é sempre o resultado de um esforço inteligente." — John Ruskin</i>
   <!-- QUOTE_END -->
 </div>
 
