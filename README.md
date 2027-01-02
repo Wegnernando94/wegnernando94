@@ -339,7 +339,7 @@ const fernando: QAEngineer = {
 
 <div align="center">
   <!-- QUOTE_START -->
-  <i>💡 "A qualidade nunca é um acidente; é sempre o resultado de um esforço inteligente." — John Ruskin</i>
+  <i>🚀 "Automatize o repetível para liberar tempo para o que importa." — Fernando Wegner</i>
   <!-- QUOTE_END -->
 </div>
 
